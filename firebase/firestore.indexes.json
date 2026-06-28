@@ -1,0 +1,18 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "exam_answer",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "user_ref",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "Date",
+          "order": "DESCENDING"
+        }
+      ]
+    }
+  ]
+}

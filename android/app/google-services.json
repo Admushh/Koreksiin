@@ -1,0 +1,78 @@
+{
+  "project_info": {
+    "project_number": "1089675936416",
+    "project_id": "koreksiin-fb1d6",
+    "storage_bucket": "koreksiin-fb1d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089675936416:android:c443c87bff2dcea045bfc5",
+        "android_client_info": {
+          "package_name": "com.mycompany.koreksiin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1089675936416-0lctis0a9q7todj90ink9k717noa55q8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.koreksiin",
+            "certificate_hash": "d97ccb12f084e6e47224401694b54aa923c94fc2"
+          }
+        },
+        {
+          "client_id": "1089675936416-2gbe0ol1dkvqgnn5ejqntef8vtm35b8u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.koreksiin",
+            "certificate_hash": "295acc48cae324f025a89867b9f692199c9e7323"
+          }
+        },
+        {
+          "client_id": "1089675936416-n2gh85n1riupl7p6qvee31kkf5gr5b8n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.koreksiin",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "1089675936416-nppcmk92r76r0kueh9rhpvel5nmtcaia.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.koreksiin",
+            "certificate_hash": "b9ef74a5a45fffc850af2ae715891720083d7708"
+          }
+        },
+        {
+          "client_id": "1089675936416-puik2i8v0a4fu21l8vaag3t5t33vfg0p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWAklBqUMlHLevKClmeDGOpo57kzii4SE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1089675936416-puik2i8v0a4fu21l8vaag3t5t33vfg0p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1089675936416-bgptf1q1717cvba5fqrut5querm29df4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.koreksiin"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
